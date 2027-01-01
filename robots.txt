@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jazzyrhythmer.github.io/parklo/sitemap.xml
